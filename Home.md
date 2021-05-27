@@ -1,10 +1,18 @@
-Install local libs:
+
+## Monorepo web app
+
+This structure is a suggestion for:
+- multiple projects with same ux/ui (admin, site, landpage)
+- app that can be divided in multiple react apps as an admin (user/dashboard/...) if this app is huge and it doesn't matter the refresh between pages
+
+
+#### Install local libs in one project:
 ```sh
 $ cd customer
 $ yarn add file:./../components
 ```
 
-Open each project folder to focus only in one project
+#### Open each project folder to focus only in one project
 ```
 |
 |_ customer -> drag'n drop this folder into IDEA
