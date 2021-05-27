@@ -1,7 +1,7 @@
 Install local libs:
 ```sh
-cd customer
-yarn add file:./../components
+$ cd customer
+$ yarn add file:./../components
 ```
 
 Open each project folder to focus only in one project
